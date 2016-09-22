@@ -1,17 +1,24 @@
 ## Feature#1: Class Point
-En esta clase se deberá crear un método que te permita resetear las coordenadas de un Point. _Nota_: se entiende por resetear, poner a (0, 0).
+En esta clase se deberá crear un método que te permita resetear las coordenadas de un Point. 
+_Nota_: se entiende por resetear, poner a (0, 0).
 
 ## Feature#2: Class User
-En esta clase se deberá crear un método que muestre el nombre del usuario con la primera letra en minúscula y el resto en mayúscula. _Ejemplo_: pEPE.
+En esta clase se deberá crear un método que muestre el nombre del usuario con la primera letra en minúscula y el resto en mayúscula. 
+_Ejemplo_: pEPE.
 
 ## Feature#3: Class DecimalCollection
-En esta clase se deberá crear un método que devuelva los valores de la colección menores que sean menores que 1.5. _Ejemplo_: 1.4.
+En esta clase se deberá crear un método que devuelva los valores de la colección menores que sean menores que 1.5. 
+_Ejemplo_: 1.4.
 
 ## Feature#4: Class Fraction
-En esta clase se deberá crear un método que indique si una fracción es propia. No debe retornar nada, sólo mostrar un mensaje con: "Sí, es propia" o "No, es impropia". _Nota_: Las fracciones propias son aquellas cuyo numerador es menor que el denominador.
+En esta clase se deberá crear un método que indique si una fracción es propia. No debe retornar nada, sólo mostrar un mensaje con: "Sí, es propia" o "No, es impropia". 
+_Nota_: Las fracciones propias son aquellas cuyo numerador es menor que el denominador.
 
 ## Feature#5: Class Fraction
-En esta clase se deberá crear un método que indique si el numerador de la fracción _a_ es mayor, menor o igual que el denominador de la fracción _b_. _Ejemplo_: a=1/2 b=4/8 - Es menor.
+En esta clase se deberá crear un método que indique si el numerador de la fracción _a_ es mayor, menor o igual que el denominador de la fracción _b_. 
+_Ejemplo_: a=1/2 b=4/8 - Es menor.
 
 ## Feature#6: Class Fraction
-En esta clase se deberá crear un método que multiplique dos fracciones. Nota: las fracciones se multiplican numeradorxnumerdor y denominadorxdenominador. _Ejemplo_: a=1/2 b=3/4 resultado=3/8
+En esta clase se deberá crear un método que multiplique dos fracciones. 
+_Nota_: las fracciones se multiplican numeradorXnumerdor y denominadorXdenominador. 
+_Ejemplo_: a=1/2 b=3/4 resultado=3/8
