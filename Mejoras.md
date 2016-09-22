@@ -11,7 +11,7 @@ _Ejemplo_: pEPE.
 Se debe implementar un test para comprobar su correcto funcionamiento.
 
 ## Feature#3: Class DecimalCollection
-En esta clase se deberá crear un método que devuelva los valores de la colección menores que sean menores que 1.5. 
+En esta clase se deberá crear un método que devuelva los valores de la colección menores que 1.5. 
 _Ejemplo_: 1.4.
 
 Se debe implementar un test para comprobar su correcto funcionamiento.
