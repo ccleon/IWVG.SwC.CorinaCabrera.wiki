@@ -3,8 +3,6 @@ En esta clase se deberá crear un método que te permita resetear las coordenada
 _Nota_: se entiende por resetear, poner a (0, 0). 
 
 Se debe implementar un test para comprobar su correcto funcionamiento.
-***
-
 
 ## Feature#2: Class User
 En esta clase se deberá crear un método que muestre el nombre del usuario con la primera letra en minúscula y el resto en mayúscula. 
