@@ -8,10 +8,10 @@ En esta clase se deberá crear un método que muestre el nombre del usuario con 
 En esta clase se deberá crear un método que devuelva los valores de la colección menores que sean menores que 1.5. _Ejemplo_: 1.4.
 
 ## Feature#4: Class Fraction
-En esta clase se deberá crear un método que indique si una fracción es propia. Nota: Las fracciones propias son aquellas cuyo numerador es menor que el denominador. No debe retornar nada, sólo mostrar un mensaje con: "Sí, es propia" o "No, es impropia"
+En esta clase se deberá crear un método que indique si una fracción es propia. No debe retornar nada, sólo mostrar un mensaje con: "Sí, es propia" o "No, es impropia". _Nota_: Las fracciones propias son aquellas cuyo numerador es menor que el denominador.
 
 ## Feature#5: Class Fraction
-En esta clase se deberá crear un método que 
+En esta clase se deberá crear un método que indique si el numerador de la fracción _a_ es mayor, menor o igual que el denominador de la fracción _b_. _Ejemplo_: a=1/2 b=4/8 - Es menor.
 
 ## Feature#6: Class Fraction
-En esta clase se deberá crear un método que 
+En esta clase se deberá crear un método que multiplique dos fracciones. Nota: las fracciones se multiplican numeradorxnumerdor y denominadorxdenominador. _Ejemplo_: a=1/2 b=3/4 resultado=3/8
